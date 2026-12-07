@@ -169,6 +169,37 @@
       extraQuestion: 'Quantos pavimentos tem a edificação e qual o motivo da inspeção? <em>(ex: 8 andares, infiltração na fachada / vistoria de rotina)</em>',
       extraLabel: 'Pavimentos e motivo',
       waPrefix: 'Inspeção Predial com Drone'
+    },
+    'alvara-via-rapida': {
+      id: 'alvara-via-rapida',
+      name: 'Alvará, Via Rápida e Desdobro Fiscal',
+      emoji: '📑',
+      intro: 'A Fazun cuida do <strong>Alvará de Funcionamento</strong> e do acompanhamento pela <strong>Via Rápida Empresa</strong> — o sistema do Estado de SP que integra prefeitura, bombeiros e demais órgãos — para regularizar o funcionamento da sua empresa.<br><br>Também fazemos o <strong>Desdobro Fiscal de IPTU</strong>, que separa a cobrança do IPTU de cada casa dentro de um mesmo terreno junto à Prefeitura.',
+      faqs: [
+        {
+          q: 'O que é a Via Rápida Empresa?',
+          a: 'É o sistema do Estado de São Paulo que integra prefeitura, bombeiros e outros órgãos para simplificar a emissão do alvará de funcionamento. A Fazun cuida de todo o levantamento e acompanhamento do seu processo dentro dele.'
+        },
+        {
+          q: 'O que é o alvará de funcionamento?',
+          a: 'É a licença da Prefeitura que autoriza sua empresa a funcionar legalmente no endereço informado, de acordo com a atividade exercida.'
+        },
+        {
+          q: 'O que é o desdobro fiscal de IPTU?',
+          a: 'É o processo que separa a cobrança do IPTU de cada casa ou unidade dentro de um mesmo terreno, para que cada uma tenha seu próprio carnê junto à Prefeitura.'
+        },
+        {
+          q: 'O desdobro fiscal desmembra a matrícula ou o lote?',
+          a: '<strong>Não.</strong> O desdobro fiscal separa apenas a cobrança do IPTU na Prefeitura — ele não regulariza a propriedade nem desmembra o lote ou a matrícula no Cartório de Registro de Imóveis. O desdobro de lote é um serviço à parte, dentro de Regularização Imobiliária.'
+        },
+        {
+          q: 'Vou precisar também do AVCB/CLCB?',
+          a: 'Depende da atividade e da área do imóvel. Quando for exigido, a Fazun cuida também do AVCB/CLCB junto ao Corpo de Bombeiros.'
+        }
+      ],
+      extraQuestion: 'Você precisa de alvará/Via Rápida Empresa, desdobro fiscal de IPTU, ou os dois? <em>(conte também a atividade da empresa ou quantas casas tem no terreno)</em>',
+      extraLabel: 'Serviço e detalhes',
+      waPrefix: 'Alvará, Via Rápida Empresa ou Desdobro Fiscal'
     }
   };
 
